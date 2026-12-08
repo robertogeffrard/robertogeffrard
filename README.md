@@ -18,8 +18,8 @@ I build systems end to end: local AI assistants that run on my own hardware, ful
 | [**Compound Interest Calculator**](https://github.com/robertogeffrard/compound-interest-calculator-cpp) | An object-oriented C++ app for projecting investment growth | C++ |
 
 ### 🧰 Tech
-**Languages:** Python · Java · C++ · JavaScript/TypeScript · Swift · SQL
-**Backend/Web:** FastAPI · Node/Express · Angular · React · REST · WebSockets
-**AI/ML:** Ollama · ChromaDB · speech pipelines · reinforcement learning
-**Data/Cloud:** MongoDB · PostgreSQL · SQLite · AWS (Lambda, S3, DynamoDB, IAM) · Docker
-**Security:** secure coding · hashing and TLS · dependency vulnerability scanning
+- **Languages:** Python · Java · C++ · JavaScript/TypeScript · Swift · SQL
+- **Backend/Web:** FastAPI · Node/Express · Angular · React · REST · WebSockets
+- **AI/ML:** Ollama · ChromaDB · speech pipelines · reinforcement learning
+- **Data/Cloud:** MongoDB · PostgreSQL · SQLite · AWS (Lambda, S3, DynamoDB, IAM) · Docker
+- **Security:** secure coding · hashing and TLS · dependency vulnerability scanning
