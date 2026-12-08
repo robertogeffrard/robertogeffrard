@@ -14,6 +14,8 @@ I build systems end to end: local AI assistants that run on my own hardware, ful
 |---|---|---|
 | [**Ultron**](https://github.com/robertogeffrard/ultron) | A privacy-first voice assistant that runs 100% locally: LLM reasoning, memory, and smart-home control | Python · FastAPI · Ollama · ChromaDB · Home Assistant |
 | [**Local AI Bridge**](https://github.com/robertogeffrard/homeassistant-local-ai-bridge) | A Home Assistant integration that routes Assist conversations to any self-hosted AI backend | Python · asyncio · aiohttp |
+| [**AI Vulnerability Explainer**](https://github.com/robertogeffrard/ai-vulnerability-explainer) | AI tool that explains security vulnerabilities in plain language, with fixes *(in progress)* | AI · Cybersecurity |
+| [**AI Phishing Detector**](https://github.com/robertogeffrard/ai-phishing-detector) | AI tool that flags phishing emails and explains the red flags *(in progress)* | AI · Cybersecurity |
 | [**Compound Interest Calculator**](https://github.com/robertogeffrard/compound-interest-calculator-cpp) | An object-oriented C++ app for projecting investment growth | C++ |
 
 ### 🧰 Tech
