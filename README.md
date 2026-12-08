@@ -1,4 +1,4 @@
-# Hi, I'm Roberto 👋
+# Hi, I'm Roberto 
 
 **Software engineer · AI systems · Cybersecurity** | Computer Science graduate | Florida
 
